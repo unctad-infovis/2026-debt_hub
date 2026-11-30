@@ -47,6 +47,8 @@ Debt Hub is UNCTAD's landing page bringing together its debt-related work — Wo
 
 Root `index.html` is a **combined demo page** (built and deployed — it's the "Live demo" link above) stacking all 6 entries with dashed placeholder blocks standing in for native Drupal content, so the assembled page can be reviewed without a Drupal instance. It is a demo only: each entry also runs standalone at its own `.html` file, and that's how the real unctad.org page embeds them, never this combined file. See the implementation plan for the full architecture and open questions (DMFAS country dataset, dashboard country-deep-link support) still pending before launch.
 
+**Drupal manifests:** each entry has a `public/assets/drupal-app*.json` (`drupal-app.json` is the hero, the rest are `drupal-app.<entry>.json`). `scripts/postbuild.js` bumps each `version`, refreshes the `js`/`css` lists from the built entry page, and generates a placeholder SVG thumbnail when the declared one is missing.
+
 ### Build & Dev Server
 
 * **vite** — development server with hot module replacement and production bundler, replaces webpack

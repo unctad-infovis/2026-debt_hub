@@ -39,7 +39,82 @@ for (const file of fs.readdirSync(distDir).filter(f => f.endsWith('.html'))) {
   const filePath = path.join(distDir, file);
   const html = fs
     .readFileSync(filePath, 'utf8')
-    .replace(/href="\//g, 'href="./')
-    .replace(/src="\//g, 'src="./');
+    .replace(/href="\/(?!\/)/g, 'href="./')
+    .replace(/src="\/(?!\/)/g, 'src="./');
   fs.writeFileSync(filePath, html);
+}
+
+// Fix CSS: convert absolute asset URLs to relative so they resolve correctly at subpaths
+// (e.g. url('/assets/img/x.png') -> url('../assets/img/x.png') since CSS lives in dist/css/).
+for (const file of fs.readdirSync(path.join(distDir, 'css'))) {
+  const cssPath = path.join(distDir, 'css', file);
+  const css = fs.readFileSync(cssPath, 'utf8');
+  fs.writeFileSync(cssPath, css.replace(/url\(['"]?\/assets\//g, match => match.replace('/assets/', '../assets/')));
+}
+
+// A plain branded SVG, no image library needed: it renders fine as an <img> thumbnail
+// anywhere Drupal's app picker shows one, and keeps the build dependency-free.
+const buildPlaceholderThumbnail = title => {
+  const safeTitle = String(title ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#004987"/>
+  <rect width="1200" height="12" fill="#009edb"/>
+  <text x="60" y="340" fill="#ffffff" font-family="Arial, sans-serif" font-size="56" font-weight="bold">${safeTitle}</text>
+  <text x="60" y="390" fill="#ffffff" font-family="Arial, sans-serif" font-size="24">UNCTAD</text>
+</svg>
+`;
+};
+
+// Drupal app manifests: one per embeddable entry (public/assets/drupal-app*.json; Drupal
+// detects them by their "schema" key, not their filename). On every build each manifest
+// gets its version bumped, its js/css lists refreshed from the tags Vite generated for its
+// entry page (shared chunk stylesheets can change), and a placeholder thumbnail generated
+// when the declared image doesn't exist. The source copy in public/ keeps the version
+// counter; the copy in dist/ (already copied by Vite) gets the same content.
+const manifestDir = 'public/assets';
+const manifestNames = fs
+  .readdirSync(manifestDir, { withFileTypes: true })
+  .filter(entry => entry.isFile() && entry.name.endsWith('.json'))
+  .map(entry => entry.name)
+  .filter(name => {
+    try {
+      return 'schema' in JSON.parse(fs.readFileSync(`${manifestDir}/${name}`, 'utf8'));
+    } catch {
+      return false;
+    }
+  });
+
+for (const name of manifestNames) {
+  const manifestSource = `${manifestDir}/${name}`;
+  const manifest = JSON.parse(fs.readFileSync(manifestSource, 'utf8'));
+  manifest.version = String((Number.parseInt(manifest.version, 10) || 0) + 1);
+
+  const entryPage = path.join(distDir, path.basename(manifest.index));
+  if (fs.existsSync(entryPage)) {
+    const head = fs.readFileSync(entryPage, 'utf8').match(/<head>([\s\S]*?)<\/head>/)[1];
+    const stylesheets = [...head.matchAll(/<link[^>]*rel="stylesheet"[^>]*href="\.\/css\/([^"]+)"/g)].map(match => `../css/${match[1]}`);
+    const script = head.match(/<script[^>]*src="\.\/(js\/[^"]+)"/)?.[1];
+    if (script) manifest.js = [`../${script}`];
+    manifest.css = ['font/fonts.css', ...stylesheets];
+  }
+
+  // Never overwrites a real thumbnail: only fills in when the declared file is missing.
+  if (manifest.thumbnail) {
+    const declaredPath = path.join(manifestDir, manifest.thumbnail);
+    if (!fs.existsSync(declaredPath)) {
+      const svgRelative = manifest.thumbnail.replace(/\.(png|jpe?g)$/i, '.svg');
+      const svgPath = path.join(manifestDir, svgRelative);
+      fs.mkdirSync(path.dirname(svgPath), { recursive: true });
+      fs.writeFileSync(svgPath, buildPlaceholderThumbnail(manifest.title));
+      manifest.thumbnail = svgRelative;
+      fs.mkdirSync(path.dirname(`${distDir}/assets/${svgRelative}`), { recursive: true });
+      fs.copyFileSync(svgPath, `${distDir}/assets/${svgRelative}`);
+    }
+  }
+
+  const manifestJson = `${JSON.stringify(manifest, null, 2)}\n`;
+  fs.writeFileSync(manifestSource, manifestJson);
+  fs.writeFileSync(`${distDir}/assets/${name}`, manifestJson);
 }

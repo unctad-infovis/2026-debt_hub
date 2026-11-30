@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "title": "Debt Hub: Debt conference",
+  "index": "../debt-conference.html",
+  "container": "<div id=\"app-root-2026-debt_hub-debt-conference\" class=\"app-root-2026-debt_hub\">Loading...</div>",
+  "script_type": "module",
+  "js": [
+    "../js/2026-debt_hub.debt-conference.min.js"
+  ],
+  "css": [
+    "font/fonts.css",
+    "../css/2026-debt_hub_theme.min.css",
+    "../css/2026-debt_hub_ButtonAnchor.min.css",
+    "../css/2026-debt_hub_debt_conference.min.css"
+  ],
+  "thumbnail": "img/thumbnail-debt-conference.svg",
+  "version": "3"
+}

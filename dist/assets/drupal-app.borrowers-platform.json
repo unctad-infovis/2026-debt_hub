@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "title": "Debt Hub: Borrowers' Platform",
+  "index": "../borrowers-platform.html",
+  "container": "<div id=\"app-root-2026-debt_hub-borrowers-platform\" class=\"app-root-2026-debt_hub\">Loading...</div>",
+  "script_type": "module",
+  "js": [
+    "../js/2026-debt_hub.borrowers-platform.min.js"
+  ],
+  "css": [
+    "font/fonts.css",
+    "../css/2026-debt_hub_theme.min.css",
+    "../css/2026-debt_hub_ButtonAnchor.min.css",
+    "../css/2026-debt_hub_UseTargetExists.min.css",
+    "../css/2026-debt_hub_StatTile.min.css",
+    "../css/2026-debt_hub_borrowers_platform.min.css"
+  ],
+  "thumbnail": "img/thumbnail-borrowers-platform.svg",
+  "version": "3"
+}
