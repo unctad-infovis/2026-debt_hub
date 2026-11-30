@@ -94,7 +94,7 @@
       "countries": []
     },
     "pillar_id": "world_of_debt",
-    "kicker": "Groundbreaking data and analysis"
+    "kicker": "Global data and analysis"
   },
   "solutions": {
     "quote": {
@@ -149,8 +149,8 @@
     "kicker": "Why it matters"
   },
   "borrowers_platform": {
-    "title": "No country can solve the debt crisis alone",
-    "description": "UNCTAD is the secretariat of the Borrowers’ Platform, a member state-led initiative of finance ministers and central bank governors. It offers borrowing countries a dedicated space to come together, share knowledge, learn from each other and speak collectively on debt issues.",
+    "title": "Borrowers' Platform",
+    "description": "No country can solve the debt crisis alone. UNCTAD is the secretariat of the Borrowers’ Platform, a member state-led initiative of finance ministers and central bank governors. It offers borrowing countries a dedicated space to come together, share knowledge, learn from each other and speak collectively on debt issues.",
     "stats": [
       {
         "value": 31,
@@ -173,7 +173,7 @@
       "url": "https://unctad.org/topic/debt-and-finance/borrowers-platform"
     },
     "pillar_id": "borrowers_platform",
-    "kicker": "UNCTAD supports the Borrowers’ Platform",
+    "kicker": "Systemic support for indebted countries",
     "quote": {
       "text": "We undertake to develop a global and representative membership of borrowing countries committed to improving debt sustainability practices and development-oriented finance, and to strengthen cooperation among borrowing countries in support of a fairer, more responsive and more equitable international debt architecture.",
       "name": "Borrowers’ Platform",
@@ -181,8 +181,8 @@
     }
   },
   "dmfas_highlight": {
-    "title": "Over 40 years building countries’ capacity to manage national debt",
-    "description": "Until recently, South Sudan tracked its loans in spreadsheets. In 2025, it became the second country, after Zambia, to install the latest version of UNCTAD's debt management software. The DMFAS programme also trains debt officers and advises governments, so borrowing decisions rest on reliable data.",
+    "title": "Debt Management and Financial Analysis System (DMFAS)",
+    "description": "Over 40 years building countries’ capacity to manage national debt. Until recently, South Sudan tracked its loans in spreadsheets. In 2025, it became the second country, after Zambia, to install the latest version of UNCTAD's debt management software. The DMFAS programme also trains debt officers and advises governments, so borrowing decisions rest on reliable data.",
     "stats": [
       {
         "value": 44,
@@ -216,7 +216,7 @@
       "url": "https://unctad.org/topic/debt-and-finance/dmfas"
     },
     "pillar_id": "dmfas",
-    "kicker": "UNCTAD’s Debt Management and Financial Analysis System (DMFAS)",
+    "kicker": "National debt management tools",
     "quote": {
       "text": "With DMFAS 7, it’s so much easier and quicker to record data. The new version will allow us to reduce the time of loan recording by half.",
       "name": "Patrick Makashini",
