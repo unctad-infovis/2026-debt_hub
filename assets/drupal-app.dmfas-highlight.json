@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "title": "Debt Hub: DMFAS",
+  "index": "../dmfas-highlight.html",
+  "container": "<div id=\"app-root-2026-debt_hub-dmfas-highlight\" class=\"app-root-2026-debt_hub\">Loading...</div>",
+  "script_type": "module",
+  "js": [
+    "../js/2026-debt_hub.dmfas-highlight.min.js"
+  ],
+  "css": [
+    "font/fonts.css",
+    "../css/2026-debt_hub_theme.min.css",
+    "../css/2026-debt_hub_ButtonAnchor.min.css",
+    "../css/2026-debt_hub_UseTargetExists.min.css",
+    "../css/2026-debt_hub_StatTile.min.css",
+    "../css/2026-debt_hub_dmfas_highlight.min.css"
+  ],
+  "thumbnail": "img/thumbnail-dmfas-highlight.svg",
+  "version": "3"
+}

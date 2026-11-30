@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "title": "Debt Hub: Solutions",
+  "index": "../solutions.html",
+  "container": "<div id=\"app-root-2026-debt_hub-solutions\" class=\"app-root-2026-debt_hub\">Loading...</div>",
+  "script_type": "module",
+  "js": [
+    "../js/2026-debt_hub.solutions.min.js"
+  ],
+  "css": [
+    "font/fonts.css",
+    "../css/2026-debt_hub_theme.min.css",
+    "../css/2026-debt_hub_UseTargetExists.min.css",
+    "../css/2026-debt_hub_solutions.min.css"
+  ],
+  "thumbnail": "img/thumbnail-solutions.svg",
+  "version": "3"
+}
