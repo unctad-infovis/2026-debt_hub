@@ -12,7 +12,7 @@ const FeaturedCharts = ({ meta, pillars }) => {
   const [gridRef, inView] = useIsVisible(0.3);
 
   return (
-    <section className="featured_charts featured-charts">
+    <section className="featured_charts featured-charts pillar_section" data-pillar={meta.pillar_id}>
       <div className="featured_charts_content">
         <PillarHeading description={meta.description} kicker={meta.kicker} pillar_id={meta.pillar_id} pillars={pillars} title={meta.title} title_class="featured_charts_title" />
         <div className={`featured_charts_stats stat_tile_group${inView ? ' stat_tile_group--inview' : ''}`} ref={gridRef}>

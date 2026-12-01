@@ -13,7 +13,7 @@ const DmfasHighlight = ({ meta, pillars }) => {
   const [gridRef, inView] = useIsVisible(0.3);
 
   return (
-    <section className="dmfas_highlight_section dmfas-highlight">
+    <section className="dmfas_highlight_section dmfas-highlight pillar_section" data-pillar={meta.pillar_id}>
       <div className="dmfas_highlight_content">
         <PillarHeading description={meta.description} kicker={meta.kicker} pillar_id={meta.pillar_id} pillars={pillars} quote={meta.quote} title={meta.title} title_class="dmfas_highlight_title" />
         <div className={`dmfas_highlight_stats stat_tile_group${inView ? ' stat_tile_group--inview' : ''}`} ref={gridRef}>

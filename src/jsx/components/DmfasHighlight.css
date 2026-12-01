@@ -1,6 +1,5 @@
 .app-root-2026-debt_hub .app {
   .dmfas_highlight_section {
-    background-color: var(--un-color-blue-lightest);
     box-sizing: border-box;
     padding: clamp(60px, 7vw, 100px) 20px;
     .dmfas_highlight_content {

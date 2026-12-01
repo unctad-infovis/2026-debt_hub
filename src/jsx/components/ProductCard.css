@@ -1,7 +1,8 @@
 .app-root-2026-debt_hub .app {
   .product_card {
-    background: #fff;
-    border-top: 4px solid var(--un-color-blue);
+    background: var(--pillar-tint);
+    border: 1px solid var(--pillar-edge);
+    border-top: 6px solid var(--pillar-color);
     box-sizing: border-box;
     display: grid;
     gap: 0;
@@ -49,7 +50,7 @@
       padding: 24px;
     }
     .product_card_kicker {
-      color: var(--debt-accent);
+      color: var(--secondary-color);
       font-size: var(--un-font-size-xxxs);
       font-weight: var(--un-font-weight-bolder);
       letter-spacing: 0.04em;
@@ -70,13 +71,13 @@
       }
     }
     .product_card_description {
-      color: var(--un-color-grey-text);
+      color: var(--un-color-grey-dark);
       font-size: var(--un-font-size-xxs);
       line-height: var(--un-line-height-normal);
       margin: 0;
     }
     .product_card_stat {
-      border-left: 3px solid var(--un-color-blue);
+      border-left: 3px solid var(--pillar-color);
       margin: 0;
       padding: 4px 0 4px 12px;
       .product_card_stat_value {
@@ -92,7 +93,7 @@
         }
       }
       .product_card_stat_label {
-        color: var(--un-color-grey-text);
+        color: var(--un-color-grey-dark);
         display: block;
         font-size: var(--un-font-size-xxs);
         margin-top: 4px;

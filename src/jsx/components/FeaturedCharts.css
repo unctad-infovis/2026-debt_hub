@@ -1,6 +1,5 @@
 .app-root-2026-debt_hub .app {
   .featured_charts {
-    background-color: var(--un-color-blue-lightest);
     box-sizing: border-box;
     padding: clamp(60px, 7vw, 100px) 20px;
     .featured_charts_content {

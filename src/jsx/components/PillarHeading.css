@@ -50,7 +50,7 @@
         clip-path: polygon(0 0, 75% 0, 100% 50%, 75% 100%, 0 100%, 25% 50%);
       }
       .pillar_photo_credit {
-        color: var(--un-color-grey-text);
+        color: var(--un-color-grey-dark);
         font-size: var(--un-font-size-xxxxs);
         line-height: var(--un-line-height-small);
         margin-top: 6px;

@@ -1,7 +1,12 @@
 .app-root-2026-debt_hub .app {
   .debt_conference_section {
+    background-color: var(--un-color-blue-darkest);
     box-sizing: border-box;
+    color: #fff;
     padding: clamp(60px, 7vw, 100px) 20px;
+    .section_kicker {
+      color: var(--un-color-blue-light);
+    }
     .debt_conference_content {
       align-items: center;
       display: grid;
@@ -26,14 +31,14 @@
       }
     }
     .debt_conference_title {
-      color: var(--debt-ink);
+      color: #fff;
       font-size: var(--un-font-size-xxxl);
       font-weight: var(--un-font-weight-bolder);
       line-height: var(--un-line-height-small);
       margin: 0;
     }
     .debt_conference_description {
-      color: #000;
+      color: #fff;
       font-size: var(--un-font-size-normal);
       line-height: var(--un-line-height-normal);
       margin: 16px 0 0;
@@ -45,13 +50,13 @@
       gap: 16px 48px;
       margin: 24px 0 0;
       .debt_conference_detail_label {
-        color: var(--un-color-grey-text);
+        color: var(--un-color-blue-light);
         font-size: var(--un-font-size-xxs);
         font-weight: var(--un-font-weight-bolder);
         text-transform: uppercase;
       }
       .debt_conference_detail_value {
-        color: var(--un-color-blue-darkest);
+        color: #fff;
         font-size: var(--un-font-size-xl);
         font-weight: var(--un-font-weight-bolder);
         margin: 4px 0 0;

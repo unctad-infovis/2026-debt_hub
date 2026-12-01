@@ -28,6 +28,14 @@
       transition:
         color 0.2s ease-out,
         text-decoration-color 0.2s ease-out;
+      li[data-pillar] &::before {
+        background-color: var(--pillar-color);
+        content: '';
+        display: inline-block;
+        height: 10px;
+        margin-right: 7px;
+        width: 10px;
+      }
       &:hover {
         color: var(--debt-link);
         text-decoration-color: currentColor;

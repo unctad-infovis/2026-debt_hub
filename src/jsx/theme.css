@@ -10,6 +10,9 @@
   --debt-link: var(--un-color-blue-text);
   --debt-figure: var(--un-color-blue-darkest);
   --debt-figure-unit: var(--un-color-blue-text);
+  --pillar-color: var(--un-color-blue);
+  --pillar-edge: transparent;
+  --pillar-tint: #fff;
   --debt-arrow-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='76 108.5 211.6 209.4'><path d='M76.4,317.5l107.8-106.5-107.1-102.1h92.2c0-.1,117.9,102,117.9,102l-109.9,106.5h-100.9c0,.1,0,0,0,0Z'/></svg>");
   .debt_arrow {
     -webkit-mask: var(--debt-arrow-mask) no-repeat center / contain;
@@ -39,5 +42,21 @@
       height: 18px;
       width: 18px;
     }
+  }
+  .pillar_section {
+    background-color: var(--pillar-tint);
+  }
+  [data-pillar='world_of_debt'] {
+    --pillar-color: var(--un-color-grey-dark);
+    --pillar-tint: #f5f4f2;
+  }
+  [data-pillar='borrowers_platform'] {
+    --pillar-color: var(--un-color-blue-darkest);
+    --pillar-edge: var(--un-color-grey-light);
+    --pillar-tint: #fff;
+  }
+  [data-pillar='dmfas'] {
+    --pillar-color: var(--un-color-blue);
+    --pillar-tint: var(--un-color-blue-lightest);
   }
 }

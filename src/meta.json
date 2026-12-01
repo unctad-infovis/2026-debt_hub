@@ -3,7 +3,7 @@
   "hero": {
     "title": "UNCTAD’s work on debt",
     "description": "Global analysis, systemic support for borrowing countries, tools and expertise for national debt management",
-    "background_image_url": "assets/img/2026-debt_hub_hero.jpg?v=4",
+    "background_image_url": "assets/img/2026-debt_hub_hero.jpg?v=6",
     "cta": {
       "label": "Our solutions",
       "target_selector": ".solutions"
@@ -49,7 +49,7 @@
         "url": "https://unctad.org/subscribe"
       }
     ],
-    "background_position": "85% 55%"
+    "background_position": "85% 50%"
   },
   "featured_charts": {
     "title": "A World of Debt",
@@ -113,7 +113,7 @@
         "id": "world_of_debt",
         "title": "A World of Debt",
         "description": "Tracking the debt crisis and its cost to people",
-        "image_url": "https://www.shutterstock.com/shutterstock/photos/2375784717/display_1500/stock-photo-a-doctor-talks-to-his-elderly-patient-during-a-home-visit-in-an-african-village-2375784717.jpg",
+        "image_url": "assets/img/2026-debt_hub_pillar_world_of_debt.jpg?v=1",
         "stat_label": "Live in countries spending more on interest than on health or education",
         "stat_value": "3.7 billion people",
         "cta_label": "Explore A World of Debt",
@@ -125,7 +125,7 @@
         "id": "borrowers_platform",
         "title": "Borrowers' Platform",
         "description": "Bringing borrowing countries together to share experience on debt management",
-        "image_url": "https://www.shutterstock.com/shutterstock/photos/2696939055/display_1500/stock-photo-geneva-switzerland-october-informal-discussion-between-international-delegates-during-2696939055.jpg",
+        "image_url": "assets/img/2026-debt_hub_pillar_borrowers_platform.jpg?v=1",
         "stat_label": "Developing countries' external debt, up X% since Y [to confirm]",
         "stat_value": "$11.7 trillion",
         "cta_label": "Visit the Borrowers' Platform",
@@ -137,7 +137,7 @@
         "id": "dmfas",
         "title": "DMFAS",
         "description": "Helping developing countries strengthen their capacity to manage their debt",
-        "image_url": "https://www.shutterstock.com/shutterstock/photos/2338617395/display_1500/stock-photo-african-business-team-working-on-computer-software-app-development-2338617395.jpg",
+        "image_url": "assets/img/2026-debt_hub_pillar_dmfas.jpg?v=1",
         "stat_label": "Worldwide use of UNCTAD’s debt management system (63 countries)",
         "stat_value": "44 years, 85 institutions",
         "cta_label": "Discover DMFAS",
@@ -266,22 +266,22 @@
         "id": "world_of_debt",
         "label": "World of Debt",
         "target_selector": ".featured-charts",
-        "image_url": "https://www.shutterstock.com/shutterstock/photos/2375784717/display_1500/stock-photo-a-doctor-talks-to-his-elderly-patient-during-a-home-visit-in-an-african-village-2375784717.jpg",
-        "image_credit": "Preview: Shutterstock 2375784717"
+        "image_url": "assets/img/2026-debt_hub_pillar_world_of_debt.jpg?v=1",
+        "image_credit": ""
       },
       {
         "id": "borrowers_platform",
         "label": "Borrowers' Platform",
         "target_selector": ".borrowers-platform",
-        "image_url": "https://www.shutterstock.com/shutterstock/photos/2696939055/display_1500/stock-photo-geneva-switzerland-october-informal-discussion-between-international-delegates-during-2696939055.jpg",
-        "image_credit": "Member states of the Borrowers’ Platform, 1st Governing Council meeting, Bangkok, Thailand, 12 October 2026"
+        "image_url": "assets/img/2026-debt_hub_pillar_borrowers_platform_section.jpg?v=2",
+        "image_credit": "UN Secretary-General António Guterres at the launch of the Borrowers’ Platform, Washington, D.C., 15 April 2026. © United Nations/UNifeed"
       },
       {
         "id": "dmfas",
         "label": "DMFAS",
         "target_selector": ".dmfas-highlight",
-        "image_url": "https://www.shutterstock.com/shutterstock/photos/2338617395/display_1500/stock-photo-african-business-team-working-on-computer-software-app-development-2338617395.jpg",
-        "image_credit": "Preview: Shutterstock 2338617395"
+        "image_url": "assets/img/2026-debt_hub_pillar_dmfas.jpg?v=1",
+        "image_credit": "© Shutterstock"
       }
     ]
   }
