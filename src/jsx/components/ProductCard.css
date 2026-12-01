@@ -107,7 +107,7 @@
     }
     &.product_card--jump:hover,
     &.product_card--jump:has(.product_card_jump:focus-visible) {
-      box-shadow: 0 16px 32px rgba(0, 26, 51, 0.22);
+      box-shadow: 0 8px 18px rgba(0, 26, 51, 0.14);
       z-index: 2;
       .product_card_jump .debt_arrow {
         translate: 0 4px;
@@ -120,7 +120,7 @@
           transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
         &:hover,
         &:has(.product_card_jump:focus-visible) {
-          transform: translateY(-8px);
+          transform: translateY(-4px);
         }
       }
     }
