@@ -1,0 +1,2 @@
+import{o as e}from"./2026-debt_hub.theme-B1P3p90W.js";var s=e(),a=({name:e,text:a,title:t,variant:l})=>(0,s.jsx)("figure",{className:"quote"+(l?` quote--${l}`:""),children:(0,s.jsxs)("blockquote",{children:[(0,s.jsx)("div",{className:"quote",children:a}),(0,s.jsxs)("div",{className:"author",children:[(0,s.jsx)("span",{className:"name",children:e}),(0,s.jsx)("span",{className:"title",children:t})]})]})});export{a as t};
+//# sourceMappingURL=2026-debt_hub.Quote-BpJRoELn.js.map
