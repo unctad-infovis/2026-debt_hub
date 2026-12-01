@@ -2,6 +2,7 @@ import ButtonAnchor from '@unctad-infovis/general-tools/components/ButtonAnchor.
 import useIsVisible from '@unctad-infovis/general-tools/helpers/UseIsVisible.js';
 
 import DmfasMap from './DmfasMap.jsx';
+import PageTop from './PageTop.jsx';
 import PillarHeading from './PillarHeading.jsx';
 import StatTile from './StatTile.jsx';
 import './DmfasHighlight.css';
@@ -14,6 +15,7 @@ const DmfasHighlight = ({ meta, pillars }) => {
 
   return (
     <section className="dmfas_highlight_section dmfas-highlight pillar_section" data-pillar={meta.pillar_id}>
+      <PageTop />
       <div className="dmfas_highlight_content">
         <PillarHeading description={meta.description} kicker={meta.kicker} pillar_id={meta.pillar_id} pillars={pillars} quote={meta.quote} title={meta.title} title_class="dmfas_highlight_title" />
         <div className={`dmfas_highlight_stats stat_tile_group${inView ? ' stat_tile_group--inview' : ''}`} ref={gridRef}>

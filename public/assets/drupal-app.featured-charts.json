@@ -11,10 +11,10 @@
     "font/fonts.css",
     "../css/2026-debt_hub_theme.min.css",
     "../css/2026-debt_hub_ButtonAnchor.min.css",
-    "../css/2026-debt_hub_UseTargetExists.min.css",
+    "../css/2026-debt_hub_Quote.min.css",
     "../css/2026-debt_hub_StatTile.min.css",
     "../css/2026-debt_hub_featured_charts.min.css"
   ],
   "thumbnail": "img/thumbnail-featured-charts.svg",
-  "version": "9"
+  "version": "11"
 }

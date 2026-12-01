@@ -10,9 +10,9 @@
   "css": [
     "font/fonts.css",
     "../css/2026-debt_hub_theme.min.css",
-    "../css/2026-debt_hub_UseTargetExists.min.css",
+    "../css/2026-debt_hub_Quote.min.css",
     "../css/2026-debt_hub_solutions.min.css"
   ],
   "thumbnail": "img/thumbnail-solutions.svg",
-  "version": "9"
+  "version": "11"
 }

@@ -1,0 +1,7 @@
+.app-root-2026-debt_hub .app {
+  /* The button is sticky, so it floats at the viewport bottom while its section is on screen;
+     the negative margin keeps its natural slot from pushing the section content down. */
+  div.container_back_to_top {
+    margin-bottom: -50px;
+  }
+}

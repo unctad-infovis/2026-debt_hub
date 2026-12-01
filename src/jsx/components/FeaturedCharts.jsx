@@ -3,6 +3,7 @@ import ChartDataWrapper from '@unctad-infovis/general-tools/components/ChartData
 import useIsVisible from '@unctad-infovis/general-tools/helpers/UseIsVisible.js';
 
 import CountryDeepLink from './CountryDeepLink.jsx';
+import PageTop from './PageTop.jsx';
 import PillarHeading from './PillarHeading.jsx';
 import StatTile from './StatTile.jsx';
 import './FeaturedCharts.css';
@@ -13,6 +14,7 @@ const FeaturedCharts = ({ meta, pillars }) => {
 
   return (
     <section className="featured_charts featured-charts pillar_section" data-pillar={meta.pillar_id}>
+      <PageTop />
       <div className="featured_charts_content">
         <PillarHeading description={meta.description} kicker={meta.kicker} pillar_id={meta.pillar_id} pillars={pillars} title={meta.title} title_class="featured_charts_title" />
         <div className={`featured_charts_stats stat_tile_group${inView ? ' stat_tile_group--inview' : ''}`} ref={gridRef}>

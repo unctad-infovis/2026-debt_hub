@@ -24,10 +24,6 @@
     ],
     "pills": [
       {
-        "label": "Our solutions",
-        "target_selector": ".solutions"
-      },
-      {
         "label": "Global analysis",
         "target_selector": ".featured-charts"
       },
@@ -145,8 +141,7 @@
         "pillar_target": ".dmfas-highlight",
         "kicker": "National debt management tools"
       }
-    ],
-    "kicker": "Why it matters"
+    ]
   },
   "borrowers_platform": {
     "title": "Borrowers' Platform",
@@ -256,10 +251,6 @@
     }
   },
   "pillars": {
-    "overview": {
-      "label": "Our solutions",
-      "target_selector": ".solutions"
-    },
     "jump_label": "Key figures",
     "items": [
       {

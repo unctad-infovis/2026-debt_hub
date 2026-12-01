@@ -74,4 +74,4 @@ Root `index.html` is a **combined demo page** (built and deployed — it's the "
 
 ## Cross-links and photos
 
-`meta.json`'s `pillars` drives the cross-links between the solution cards and the three pillar sections ("Key figures" jump buttons and the nav above each pillar title). Links only render when the target section exists on the page. Each pillar has an `image_url` and `image_credit` for the chevron-shaped photo (currently unlicensed Shutterstock previews, mockup only – replace before launch); empty values show a neutral placeholder.
+`meta.json`'s `pillars` drives the cross-links between the solution cards and the three pillar sections (the "Key figures" jump buttons). Links only render when the target section exists on the page. Each pillar has an `image_url` and `image_credit` for the chevron-shaped photo (currently unlicensed Shutterstock previews, mockup only – replace before launch); empty values show a neutral placeholder.
