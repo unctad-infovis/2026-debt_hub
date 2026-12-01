@@ -34,18 +34,19 @@ const STATUS_LABELS = { 2: 'Current installation', 1: 'Past installation' };
 
 const DmfasMap = ({ caption, countries_csv_url }) => {
   const chartRef = useRef(null);
+  const mapRef = useRef(null);
   const [status, setStatus] = useState(countries_csv_url ? 'loading' : 'empty');
 
   const createMap = useCallback((data, topology) => {
     Highcharts.setOptions({ lang: { decimalPoint: '.', thousandsSep: ' ' } });
 
-    chartRef.current = Highcharts.mapChart('dmfas_map_container', {
+    chartRef.current = Highcharts.mapChart(mapRef.current, {
       accessibility: {
         description: 'World map showing countries with a current or past installation of UNCTAD’s DMFAS debt-management software.'
       },
       chart: {
         backgroundColor: 'transparent',
-        height: Math.max((document.getElementById('dmfas_map_container').offsetWidth * 7) / 16, 380),
+        height: Math.max((mapRef.current.offsetWidth * 7) / 16, 380),
         type: 'map'
       },
       credits: { enabled: false },
@@ -125,7 +126,7 @@ const DmfasMap = ({ caption, countries_csv_url }) => {
       {/* Always mounted (never `hidden`, so it keeps a real, correctly-sized DOM node —
           `display:none` would zero its offsetWidth right when createMap reads it) and only
           actually filled once the async load resolves; empty until then. */}
-      <div className="dmfas_map" id="dmfas_map_container" />
+      <div className="dmfas_map" ref={mapRef} />
       {caption && <p className="dmfas_map_caption">{caption}</p>}
       {status === 'ready' && (
         <ul className="dmfas_map_legend">

@@ -16,7 +16,7 @@ const PageTop = () => {
 
   const handleClick = () => {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    (document.getElementById('hero') ?? document.body).scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    (document.getElementById(`app-root-${__PROJECT_NAME__}-hero`) ?? document.body).scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
   };
 
   return (

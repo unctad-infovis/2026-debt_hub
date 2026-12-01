@@ -10,7 +10,7 @@ const Hero = ({ meta }) => {
 
   return (
     <div className="hero_wrapper">
-      <section className="hero" id="hero" style={background_image_url ? { backgroundImage: `url(${resolveAsset(background_image_url)})`, backgroundPosition: background_position } : undefined}>
+      <section className="hero" style={background_image_url ? { backgroundImage: `url(${resolveAsset(background_image_url)})`, backgroundPosition: background_position } : undefined}>
         <div className="hero_content">
           <div className="hero_heading">
             <h1 className="hero_title">{title}</h1>

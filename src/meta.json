@@ -6,7 +6,7 @@
     "background_image_url": "assets/img/2026-debt_hub_hero.webp?v=1",
     "cta": {
       "label": "Our solutions",
-      "target_selector": ".solutions"
+      "target_selector": "#app-root-2026-debt_hub-solutions"
     },
     "show_cta": false,
     "show_nav_cards": false,
@@ -14,30 +14,30 @@
       {
         "label": "World of Debt",
         "image_url": "assets/img/2026-debt_hub_nav_world_of_debt.webp?v=1",
-        "target_selector": ".featured-charts"
+        "target_selector": "#app-root-2026-debt_hub-featured-charts"
       },
       {
         "label": "DMFAS",
         "image_url": "assets/img/2026-debt_hub_nav_dmfas.webp?v=1",
-        "target_selector": ".dmfas-highlight"
+        "target_selector": "#app-root-2026-debt_hub-dmfas-highlight"
       }
     ],
     "pills": [
       {
         "label": "Global analysis",
-        "target_selector": ".featured-charts"
+        "target_selector": "#app-root-2026-debt_hub-featured-charts"
       },
       {
         "label": "Borrower support",
-        "target_selector": ".borrowers-platform"
+        "target_selector": "#app-root-2026-debt_hub-borrowers-platform"
       },
       {
         "label": "Public debt management",
-        "target_selector": ".dmfas-highlight"
+        "target_selector": "#app-root-2026-debt_hub-dmfas-highlight"
       },
       {
         "label": "Debt conference",
-        "target_selector": ".debt-conference",
+        "target_selector": "#app-root-2026-debt_hub-debt-conference",
         "highlight": true
       },
       {
@@ -114,7 +114,7 @@
         "stat_value": "3.7 billion people",
         "cta_label": "Explore A World of Debt",
         "url": "https://unctad.org/publication/world-of-debt",
-        "pillar_target": ".featured-charts",
+        "pillar_target": "#app-root-2026-debt_hub-featured-charts",
         "kicker": "Global data and analysis"
       },
       {
@@ -126,7 +126,7 @@
         "stat_value": "$11.7 trillion",
         "cta_label": "Visit the Borrowers' Platform",
         "url": "https://unctad.org/topic/debt-and-finance/borrowers-platform",
-        "pillar_target": ".borrowers-platform",
+        "pillar_target": "#app-root-2026-debt_hub-borrowers-platform",
         "kicker": "Systemic support for indebted countries"
       },
       {
@@ -138,7 +138,7 @@
         "stat_value": "44 years, 85 institutions",
         "cta_label": "Discover DMFAS",
         "url": "https://unctad.org/topic/debt-and-finance/dmfas",
-        "pillar_target": ".dmfas-highlight",
+        "pillar_target": "#app-root-2026-debt_hub-dmfas-highlight",
         "kicker": "National debt management tools"
       }
     ]
@@ -256,21 +256,21 @@
       {
         "id": "world_of_debt",
         "label": "World of Debt",
-        "target_selector": ".featured-charts",
+        "target_selector": "#app-root-2026-debt_hub-featured-charts",
         "image_url": "assets/img/2026-debt_hub_pillar_world_of_debt.webp?v=1",
         "image_credit": ""
       },
       {
         "id": "borrowers_platform",
         "label": "Borrowers' Platform",
-        "target_selector": ".borrowers-platform",
+        "target_selector": "#app-root-2026-debt_hub-borrowers-platform",
         "image_url": "assets/img/2026-debt_hub_pillar_borrowers_platform_section.webp?v=1",
         "image_credit": "UN Secretary-General António Guterres at the launch of the Borrowers’ Platform, Washington, D.C., 15 April 2026. © United Nations/UNifeed"
       },
       {
         "id": "dmfas",
         "label": "DMFAS",
-        "target_selector": ".dmfas-highlight",
+        "target_selector": "#app-root-2026-debt_hub-dmfas-highlight",
         "image_url": "assets/img/2026-debt_hub_pillar_dmfas.webp?v=1",
         "image_credit": "© Shutterstock"
       }

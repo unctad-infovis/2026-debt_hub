@@ -74,4 +74,13 @@ Root `index.html` is a **combined demo page** (built and deployed — it's the "
 
 ## Cross-links and photos
 
-`meta.json`'s `pillars` drives the cross-links between the solution cards and the three pillar sections (the "Key figures" jump buttons). Links only render when the target section exists on the page. Each pillar has an `image_url` and `image_credit` for the chevron-shaped photo (currently unlicensed Shutterstock previews, mockup only – replace before launch); empty values show a neutral placeholder.
+`meta.json`'s `pillars` drives the cross-links between the solution cards and the three pillar sections (the card jump buttons). Links only render when the target section exists on the page. Each pillar has an `image_url` and `image_credit` for the chevron-shaped photo (currently unlicensed Shutterstock previews, mockup only – replace before launch); empty values show a neutral placeholder.
+
+## Embedding rules (must not break the host CMS)
+
+Every entry is embedded into a Drupal page, so this code must never affect anything outside its own containers.
+
+* **CSS:** every rule is nested under `.app-root-2026-debt_hub` (the container class from `drupal-app*.json`). No bare element, `html`, `body`, `:root` or generic class selectors at the top level. `@keyframes` names carry a `debt_hub_` prefix.
+* **JS selectors and ids:** never look up or create generic ids or classes (`#hero`, `.solutions`, `#map`). Use the project-specific container ids `#app-root-2026-debt_hub-<entry>`, React refs, or ids prefixed with the project name. `meta.json` `target_selector` and `pillar_target` values follow this too.
+* **Globals:** add nothing to the host page beyond what is needed. Listeners are removed on unmount; the only intentional global is `window.appRef`, required by general-tools.
+* The back-to-top button is rendered once by the hero entry (`position: fixed`), so it only exists on pages that embed the hero.
