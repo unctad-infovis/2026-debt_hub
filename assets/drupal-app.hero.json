@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "title": "Debt Hub: Hero",
+  "index": "../hero.html",
+  "container": "<div id=\"app-root-2026-debt_hub-hero\" class=\"app-root-2026-debt_hub\">Loading...</div>",
+  "script_type": "module",
+  "js": [
+    "../js/2026-debt_hub.hero.min.js"
+  ],
+  "css": [
+    "font/fonts.css",
+    "../css/2026-debt_hub_theme.min.css",
+    "../css/2026-debt_hub_ButtonAnchor.min.css",
+    "../css/2026-debt_hub_hero.min.css"
+  ],
+  "thumbnail": "img/thumbnail-hero.svg",
+  "version": "18"
+}
