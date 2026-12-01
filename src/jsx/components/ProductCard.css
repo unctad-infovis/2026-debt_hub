@@ -99,18 +99,33 @@
           outline-offset: -3px;
         }
       }
-      .debt_arrow {
-        height: 28px;
-        transition: translate 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-        width: 28px;
+      .product_card_jump_icon {
+        align-items: center;
+        background-color: var(--debt-accent);
+        border-radius: 50%;
+        display: inline-flex;
+        flex: none;
+        height: 44px;
+        justify-content: center;
+        transition: background-color 0.25s ease-out;
+        width: 44px;
+        .debt_arrow {
+          --debt-arrow-color: #fff;
+          height: 18px;
+          transition: translate 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+          width: 18px;
+        }
       }
     }
     &.product_card--jump:hover,
     &.product_card--jump:has(.product_card_jump:focus-visible) {
       box-shadow: 0 8px 18px rgba(0, 26, 51, 0.14);
       z-index: 2;
-      .product_card_jump .debt_arrow {
-        translate: 0 4px;
+      .product_card_jump_icon {
+        background-color: var(--secondary-color);
+        .debt_arrow {
+          translate: 0 3px;
+        }
       }
     }
     @media (prefers-reduced-motion: no-preference) {
@@ -125,7 +140,8 @@
       }
     }
     @media (prefers-reduced-motion: reduce) {
-      .product_card_jump .debt_arrow {
+      .product_card_jump_icon,
+      .product_card_jump_icon .debt_arrow {
         transition: none;
       }
     }

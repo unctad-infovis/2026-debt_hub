@@ -36,7 +36,9 @@ const ProductCard = ({ kicker, title, description, image_url, stat_label, stat_v
         <div className="product_card_actions">
           {canJump && (
             <button aria-label={`${jump_label} about ${title}`} className="product_card_jump" onClick={() => scrollToSelector(pillar_target)} type="button">
-              <span aria-hidden="true" className="debt_arrow debt_arrow--down" />
+              <span aria-hidden="true" className="product_card_jump_icon">
+                <span className="debt_arrow debt_arrow--down" />
+              </span>
             </button>
           )}
         </div>
