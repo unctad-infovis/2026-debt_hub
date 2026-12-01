@@ -95,8 +95,9 @@ for (const name of manifestNames) {
   if (fs.existsSync(entryPage)) {
     const head = fs.readFileSync(entryPage, 'utf8').match(/<head>([\s\S]*?)<\/head>/)[1];
     const stylesheets = [...head.matchAll(/<link[^>]*rel="stylesheet"[^>]*href="\.\/css\/([^"]+)"/g)].map(match => `../css/${match[1]}`);
-    const script = head.match(/<script[^>]*src="\.\/(js\/[^"]+)"/)?.[1];
-    if (script) manifest.js = [`../${script}`];
+    // Entry pages carry one module script; the combined index.html carries all of them.
+    const scripts = [...head.matchAll(/<script[^>]*src="\.\/(js\/[^"]+)"/g)].map(match => `../${match[1]}`);
+    if (scripts.length) manifest.js = scripts;
     manifest.css = ['font/fonts.css', ...stylesheets];
   }
 

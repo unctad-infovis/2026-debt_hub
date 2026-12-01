@@ -1,18 +1,30 @@
 {
   "schema": 1,
-  "title": "Debt Hub: Hero",
-  "index": "../hero.html",
-  "container": "<div id=\"app-root-2026-debt_hub-hero\" class=\"app-root-2026-debt_hub\">Loading...</div>",
+  "title": "Debt Hub",
+  "index": "../index.html",
+  "container": "<div id=\"app-root-2026-debt_hub-hero\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-solutions\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-featured-charts\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-borrowers-platform\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-dmfas-highlight\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-debt-conference\" class=\"app-root-2026-debt_hub\">Loading...</div>",
   "script_type": "module",
   "js": [
-    "../js/2026-debt_hub.hero.min.js"
+    "../js/2026-debt_hub.hero.min.js",
+    "../js/2026-debt_hub.featured-charts.min.js",
+    "../js/2026-debt_hub.solutions.min.js",
+    "../js/2026-debt_hub.borrowers-platform.min.js",
+    "../js/2026-debt_hub.dmfas-highlight.min.js",
+    "../js/2026-debt_hub.debt-conference.min.js"
   ],
   "css": [
     "font/fonts.css",
     "../css/2026-debt_hub_theme.min.css",
     "../css/2026-debt_hub_ButtonAnchor.min.css",
-    "../css/2026-debt_hub_hero.min.css"
+    "../css/2026-debt_hub_hero.min.css",
+    "../css/2026-debt_hub_Quote.min.css",
+    "../css/2026-debt_hub_StatTile.min.css",
+    "../css/2026-debt_hub_featured_charts.min.css",
+    "../css/2026-debt_hub_solutions.min.css",
+    "../css/2026-debt_hub_borrowers_platform.min.css",
+    "../css/2026-debt_hub_dmfas_highlight.min.css",
+    "../css/2026-debt_hub_debt_conference.min.css"
   ],
-  "thumbnail": "img/thumbnail-hero.svg",
-  "version": "17"
+  "thumbnail": "img/thumbnail-debt-hub.svg",
+  "version": "2"
 }
