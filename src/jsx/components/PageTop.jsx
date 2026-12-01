@@ -1,12 +1,31 @@
-import BackToTop from '@unctad-infovis/general-tools/components/BackToTop.jsx';
+import { useEffect, useState } from 'react';
 
 import './PageTop.css';
 
-// general-tools' BackToTop looks its target up inside window.appRef. Here every section is a separate
-// embed, so the whole document is the lookup scope and the target is the hero on the page.
+// One page-wide button, rendered by the hero entry. Every section is a separate embed, so a
+// position: fixed button is the only way to span them all; it appears once the hero is scrolled past.
 const PageTop = () => {
-  window.appRef = { current: document };
-  return <BackToTop selector="#hero" />;
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setVisible(window.scrollY > window.innerHeight * 0.75);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  const handleClick = () => {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    (document.getElementById('hero') ?? document.body).scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+  };
+
+  return (
+    <button aria-label="Back to top" className={`page_top${visible ? ' page_top--visible' : ''}`} onClick={handleClick} tabIndex={visible ? 0 : -1} type="button">
+      <svg aria-hidden="true" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="3.5" viewBox="0 0 24 24">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+  );
 };
 
 export default PageTop;

@@ -3,6 +3,7 @@ import { useRef } from 'react';
 import '@unctad-infovis/general-tools/styles/styles.css';
 
 import Hero from './components/Hero.jsx';
+import PageTop from './components/PageTop.jsx';
 import './theme.css';
 
 // Article.mdx is unused by this project — all copy for the hero,
@@ -17,6 +18,7 @@ const App = ({ meta }) => {
   return (
     <div className="app" ref={appRef}>
       <Hero meta={meta} />
+      <PageTop />
     </div>
   );
 };

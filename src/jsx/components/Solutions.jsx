@@ -1,5 +1,4 @@
 import Quote from '@unctad-infovis/general-tools/components/Quote.jsx';
-import PageTop from './PageTop.jsx';
 import ProductCard from './ProductCard.jsx';
 import './Solutions.css';
 
@@ -7,7 +6,6 @@ import './Solutions.css';
 // destinations, not a place to replicate their content.
 const Solutions = ({ meta, jump_label }) => (
   <section className="solutions_section solutions">
-    <PageTop />
     <div className="solutions_content">
       <div className="solutions_header">
         <div className="solutions_heading">

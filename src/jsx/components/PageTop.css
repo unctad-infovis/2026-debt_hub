@@ -1,7 +1,48 @@
 .app-root-2026-debt_hub .app {
-  /* The button is sticky, so it floats at the viewport bottom while its section is on screen;
-     the negative margin keeps its natural slot from pushing the section content down. */
-  div.container_back_to_top {
-    margin-bottom: -50px;
+  .page_top {
+    align-items: center;
+    background-color: var(--un-color-yellow);
+    border: 0;
+    border-radius: 50px;
+    bottom: 15px;
+    box-shadow: 0 0 10px #000;
+    color: #000;
+    cursor: pointer;
+    display: inline-flex;
+    height: 50px;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    position: fixed;
+    right: 50px;
+    visibility: hidden;
+    width: 50px;
+    z-index: 15;
+    @media (prefers-reduced-motion: no-preference) {
+      transition:
+        opacity 0.25s ease-out,
+        visibility 0.25s;
+    }
+    @media all and (max-width: 970px) {
+      right: 20px;
+    }
+    @media all and (max-width: 600px) {
+      display: none;
+    }
+    &.page_top--visible {
+      opacity: 1;
+      pointer-events: auto;
+      visibility: visible;
+    }
+    &:hover,
+    &:focus-visible {
+      background-color: var(--un-color-blue-dark);
+      color: #fff;
+    }
+    svg {
+      display: block;
+      height: 24px;
+      width: 24px;
+    }
   }
 }
