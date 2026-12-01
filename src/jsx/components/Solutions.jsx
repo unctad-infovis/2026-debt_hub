@@ -35,7 +35,7 @@ const Solutions = ({ meta, jump_label }) => (
       </div>
       <div className="solutions_grid">
         {meta.items.map(item => (
-          <ProductCard kicker={item.kicker} pillar_id={item.id} cta_label={item.cta_label} description={item.description} image_url={item.image_url} jump_label={jump_label} key={item.id} stat_label={item.stat_label} pillar_target={item.pillar_target} stat_value={item.stat_value} title={item.title} url={item.url} />
+          <ProductCard kicker={item.kicker} pillar_id={item.id} description={item.description} image_url={item.image_url} jump_label={jump_label} key={item.id} stat_label={item.stat_label} pillar_target={item.pillar_target} stat_value={item.stat_value} title={item.title} />
         ))}
       </div>
     </div>

@@ -207,7 +207,7 @@
       "caption": "Countries with a current or past installation of UNCTAD's DMFAS debt management software."
     },
     "cta": {
-      "label": "Visit DMFAS",
+      "label": "Discover DMFAS",
       "url": "https://unctad.org/topic/debt-and-finance/dmfas"
     },
     "pillar_id": "dmfas",
@@ -251,7 +251,7 @@
     }
   },
   "pillars": {
-    "jump_label": "Key figures",
+    "jump_label": "Learn more",
     "items": [
       {
         "id": "world_of_debt",
