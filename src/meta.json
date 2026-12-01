@@ -49,35 +49,28 @@
   },
   "featured_charts": {
     "title": "A World of Debt",
-    "description": "Developing countries' public debt continues to grow. The main problem is the cost. They pay far higher interest rates than developed countries. In many, interest bills now exceed spending on health or education.",
+    "description": "Developing countries' public debt continues to grow, and they are paying far higher interest rates than developed countries. In many, interest bills now exceed spending on health or education. Meanwhile, external finance is harder to access, as bilateral lenders divert aid and private creditors become more risk averse.",
     "stats": [
       {
         "value": 111,
-        "label": "Global public debt has more than doubled since 2010, reaching $111 trillion in 2025.",
+        "label": "Global public debt has spiralled, more than doubling between 2010 and 2025.",
         "prefix": "$",
         "suffix": " trillion",
-        "decimals": 0,
-        "lead": "Debt has spiralled."
+        "decimals": 0
       },
       {
         "value": 5.2,
-        "label": "Their rates reach 5.2%, against 2.2% for developed countries. They paid nearly $1 trillion in interest in 2025.",
+        "label": "Interest rate for developing countries, against 2.2% for developed ones. At developed-country rates, they would save about $500 billion a year.",
         "prefix": "",
         "suffix": "%",
-        "decimals": 1,
-        "lead": "Developing countries pay far more to borrow."
+        "decimals": 1
       },
       {
         "value": 3.7,
-        "label": "Today, 3.7 billion people live in countries that spend more on interest than on health or education, putting essential services at risk.",
+        "label": "Live in countries that spend more on interest payments than on education or health, 1.2 billion more than in 2010.",
         "prefix": "",
         "suffix": " billion people",
-        "decimals": 1,
-        "lead": "People's futures are directly affected."
-      },
-      {
-        "lead": "External finance is harder to access.",
-        "label": "Bilateral lenders are diverting aid, and private creditors are more risk averse."
+        "decimals": 1
       }
     ],
     "chart_id": "DAaJ2",
@@ -90,7 +83,12 @@
       "countries": []
     },
     "pillar_id": "world_of_debt",
-    "kicker": "Global data and analysis"
+    "kicker": "Global data and analysis",
+    "quote": {
+      "text": "High, and rising, interest costs are putting the brakes on development.",
+      "name": "A World of Debt 2026",
+      "title": "UN Trade and Development (UNCTAD)"
+    }
   },
   "solutions": {
     "quote": {
@@ -101,7 +99,7 @@
     "title": "Unsustainable debt holds back development",
     "description": [
       "Governments use public debt to finance public services and infrastructure, protect and invest in their people and build a better future.",
-      "But when interest costs rise too high, people’s futures are at risk. This is the reality facing a growing number of developing countries.",
+      "But when interest costs rise too high, development stalls and people pay the price.",
       "Today, 3.7 billion people live in countries spending more on interest payments than on health or education."
     ],
     "items": [
