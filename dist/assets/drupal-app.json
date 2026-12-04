@@ -2,7 +2,7 @@
   "schema": 1,
   "title": "Debt Hub",
   "index": "../index.html",
-  "container": "<div id=\"app-root-2026-debt_hub-hero\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-solutions\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-featured-charts\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-borrowers-platform\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-dmfas-highlight\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-debt-conference\" class=\"app-root-2026-debt_hub\">Loading...</div>",
+  "container": "<div id=\"app-root-2026-debt_hub\" class=\"app-root-2026-debt_hub\"><div id=\"app-root-2026-debt_hub-hero\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-solutions\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-featured-charts\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-borrowers-platform\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-dmfas-highlight\" class=\"app-root-2026-debt_hub\">Loading...</div><div id=\"app-root-2026-debt_hub-debt-conference\" class=\"app-root-2026-debt_hub\">Loading...</div></div>",
   "script_type": "module",
   "js": [
     "../js/2026-debt_hub.hero.min.js",
@@ -26,5 +26,5 @@
     "../css/2026-debt_hub_debt_conference.min.css"
   ],
   "thumbnail": "img/2026-debt_hub_thumbnail.jpg",
-  "version": "5"
+  "version": "6"
 }
