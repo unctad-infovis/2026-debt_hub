@@ -60,7 +60,7 @@ code,name,status
 646,Rwanda,current
 678,Sao Tome and Principe,past
 686,Senegal,current
-275,State of Palestine,past
+275,State of Palestine,current
 729,Sudan,current
 760,Syrian Arab Republic,current
 762,Tajikistan,current
@@ -75,3 +75,4 @@ code,name,status
 887,Yemen,current
 894,Zambia,current
 716,Zimbabwe,current
+728,South Sudan,current
